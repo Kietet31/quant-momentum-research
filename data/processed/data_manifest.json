@@ -1,0 +1,34 @@
+{
+  "generated_utc": "2026-12-08T15:06:55Z",
+  "sources": {
+    "prices": "Yahoo Finance v8 chart JSON (dividend & split adjusted close)",
+    "risk_free_rate": "Kenneth R. French Data Library F-F_Research_Data_Factors_daily"
+  },
+  "tickers": [
+    "XLB",
+    "XLE",
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLP",
+    "XLU",
+    "XLV",
+    "XLY",
+    "SPY"
+  ],
+  "validation": {
+    "n_rows": 6561,
+    "n_tickers": 10,
+    "start_date": "1999-12-01",
+    "end_date": "2025-12-31",
+    "extreme_jump_count": 0,
+    "extreme_jumps": []
+  },
+  "dropped_unaligned_rows": 0,
+  "rf_missing_dates_filled": 0,
+  "checksums_sha256": {
+    "adj_close.csv": "6fdbbb1b4f8fae0993b807fc0056a69b6e6c0cc419526f88fdc0e53ae99f08c0",
+    "daily_returns.csv": "39d520f91e56fc473990ead16184a2fff99b946f7163746e4efe0f638fbadc2b",
+    "rf_daily.csv": "b3ac29301afcfe535d464916a678a2914a34e356242227cc517a89049de3681d"
+  }
+}
